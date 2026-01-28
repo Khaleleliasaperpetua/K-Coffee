@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K/KAPE | Khalel Coffee</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background-color: #fdfaf7; color: #332a24; line-height: 1.4; scroll-behavior: smooth; }
+
+        header { background: rgba(51, 42, 36, 0.98); color: #fff; padding: 0.6rem 5%; position: fixed; width: 100%; top: 0; z-index: 1000; }
+        nav { display: flex; justify-content: space-between; align-items: center; max-width: 1100px; margin: 0 auto; }
+        .logo { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: bold; }
+        .logo span { color: #d4a373; font-size: 2rem; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: white; text-decoration: none; font-size: 0.75rem; text-transform: uppercase; transition: 0.3s; }
+
+        .hero { height: 50vh; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1350&q=80'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; text-align: center; color: white; padding-top: 60px; }
+        .hero-content h1 { font-family: 'Playfair Display', serif; font-size: 3rem; line-height: 1.1; }
+        .highlight { color: #d4a373; }
+
+        section { padding: 30px 5%; max-width: 1100px; margin: 0 auto; text-align: center; }
+        h2 { font-family: 'Playfair Display', serif; font-size: 2rem; margin-bottom: 10px; }
+
+        .description-box { max-width: 700px; margin: 0 auto; background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); border-left: 4px solid #d4a373; }
+        .description-box p { font-size: 1rem; color: #555; font-style: italic; }
+
+        /* Menu Section - 400ml Highlight */
+        .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 15px; }
+        .menu-item { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); border-top: 3px solid #d4a373; }
+        .menu-item h3 { font-size: 1.2rem; margin-bottom: 5px; }
+        .size-tag { display: inline-block; background: #332a24; color: #d4a373; font-size: 0.7rem; padding: 2px 8px; border-radius: 20px; margin-bottom: 8px; font-weight: bold; }
+        .price { font-weight: 600; font-size: 1.1rem; color: #332a24; }
+
+        .forms-container { display: flex; flex-wrap: wrap; gap: 20px; text-align: left; margin-top: 20px; align-items: stretch; }
+        .form-column { flex: 1; min-width: 320px; display: flex; flex-direction: column; }
+        
+        form { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,0.05); flex-grow: 1; }
+        input, select, textarea { width: 100%; padding: 10px; margin-bottom: 10px; border: 1px solid #ddd; border-radius: 6px; font-family: inherit; font-size: 0.85rem; }
+        
+        .submit-btn { background: #d4a373; color: white; border: none; padding: 12px; width: 100%; font-weight: bold; cursor: pointer; border-radius: 6px; font-size: 0.9rem; transition: 0.3s; }
+        .submit-btn:hover { background: #332a24; }
+
+        .gcash-box { background: #007dfe; color: white; padding: 15px; border-radius: 12px; margin-top: 15px; text-align: center; }
+        .gcash-logo { width: 80px; margin-bottom: 5px; }
+        .payment-qr-container { background: white; padding: 8px; border-radius: 8px; width: 130px; margin: 10px auto; }
+        .payment-qr-container img { width: 100%; height: auto; }
+
+        footer { background: #332a24; color: white; text-align: center; padding: 20px; margin-top: 30px; font-size: 0.85rem; }
+        
+        @media (max-width: 768px) { 
+            .hero-content h1 { font-size: 2.2rem; } 
+            section { padding: 25px 5%; }
+            nav ul { display: none; } 
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo"><span>K</span>/KAPE</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#order">Order</a></li>
+                <li><a href="#feedback">Feedback</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1><span class="highlight">K</span>/KAPE</h1>
+            <p>Premium Cavite Brew. Crafting connections one cup,bottles at a time.</p>
+            <p>Start your day with Devotion with Coffee</p>
+            <P>Filipos 4:6</P>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="description-box">
+            <h2>About Khalel</h2>
+            <p>"Nagsimula sa hilig, lumago sa pangarap. Ang K/KAPE ay binuo para magbigay ng de-kalidad na timpla na swak sa panlasa at budget mo."</p>
+        </div>
+    </section>
+
+    <section id="menu">
+        <h2>Specialty Drinks</h2>
+        <p style="font-size: 0.9rem; margin-bottom: 15px; color: #888;">All served in <strong>400ml</strong> cups,bottles</p>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <span class="size-tag">400ML</span>
+                <h3>K-Latte</h3>
+                <p class="price">₱120.00</p>
+            </div>
+            <div class="menu-item">
+                <span class="size-tag">400ML</span>
+                <h3>K-Americano</h3>
+                <p class="price">₱110.00</p>
+            </div>
+            <div class="menu-item">
+                <span class="size-tag">400ML</span>
+                <h3>K-Macchiato</h3>
+                <p class="price">₱115.00</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="order">
+        <h2>Order & Feedback</h2>
+        <div class="forms-container">
+            
+            <div class="form-column">
+                <form action="https://formspree.io/f/mqakpeoz" method="POST">
+                    <h3 style="margin-bottom:10px; font-size: 1.2rem;"> Place Order</h3>
+                    <input type="hidden" name="_subject" value="New K/KAPE Order!">
+                    <input type="text" name="Full Name" placeholder="Full Name" required>
+                    <input type="text" name="Phone Number" placeholder="Contact Number" required>
+                    <input type="text" name="Location" placeholder="Delivery Address" required>
+                    <select name="Order Selection" required>
+                        <option value="" disabled selected>Select your drink (400ml)</option>
+                        <option value="K-Latte">K-Spanish Latte (400ml)</option>
+                        <option value="K-Americano">K-Americano (400ml)</option>
+                        <option value="K-Macchiato">K-Iced Latte  (400ml)</option>
+                    </select>
+                    <textarea name="Special Instructions" rows="2" placeholder="Instructions (e.g. Iced, Ref No.)"></textarea>
+                    <button type="submit" class="submit-btn">Submit Order</button>
+                </form>
+
+                <div class="gcash-box">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/GCash_logo.svg/1200px-GCash_logo.svg.png" alt="G-Cash" class="gcash-logo">
+                    <p style="font-size: 0.8rem;">Pay to: <strong>0965 617 3751</strong></p>
+                    <div class="payment-qr-container">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://drive.google.com/drive/folders/1fPxRWez7n3s7zz4Vm09JNw9HUY2ywHCq" alt="GCash QR">
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-column" id="feedback">
+                <form action="https://formspree.io/f/mqakpeoz" method="POST" style="background: #332a24; color: white;">
+                    <h3 style="margin-bottom:10px; font-size: 1.2rem;">⭐ Feedback</h3>
+                    <input type="hidden" name="_subject" value="New Private Feedback!">
+                    <input type="text" name="Name" placeholder="Name (Optional)" style="background: #fdfaf7;">
+                    <select name="Rating" style="background: #fdfaf7;">
+                        <option value="5 Stars">⭐⭐⭐⭐⭐ - Loved it!</option>
+                        <option value="4 Stars">⭐⭐⭐⭐ - Great</option>
+                        <option value="3 Stars">⭐⭐⭐ - Good</option>
+                    </select>
+                    <textarea name="Message" rows="9" placeholder="Your message..." required style="background: #fdfaf7;"></textarea>
+                    <button type="submit" class="submit-btn" style="background: #fff; color: #332a24;">Send Feedback</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p><strong>A Sizon St. Brgy 10-B, Cavite</strong> | 0965 617 3751</p>
+        <p>&copy; 2026 K/KAPE by Khalel.</p>
+    </footer>
+
+</body>
+</html>
